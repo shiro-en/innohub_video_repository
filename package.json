@@ -1,0 +1,28 @@
+{
+  "name": "remotion-training-video",
+  "version": "1.0.0",
+  "description": "企業研修動画自動生成ツール",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render TrainingVideo out/video.mp4",
+    "build:preview": "npx remotion render TrainingVideo out/video.mp4 --image-format=jpeg --quality=80",
+    "generate": "node scripts/generate-composition.mjs",
+    "generate:audio": "node scripts/generate-audio.mjs",
+    "generate:audio:elevenlabs": "node scripts/generate-audio-elevenlabs.mjs",
+    "build:all": "bash scripts/build-video.sh"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "@remotion/transitions": "4.0.242",
+    "dotenv": "^17.3.1",
+    "mammoth": "^1.11.0",
+    "music-metadata": "^11.12.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.5.3"
+  }
+}

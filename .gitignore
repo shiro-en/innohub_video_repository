@@ -1,0 +1,11 @@
+node_modules/
+.cache/
+out/
+.env
+.env.*
+.DS_Store
+*.bak
+.claude/
+node_modules/
+archive/
+*.mp4

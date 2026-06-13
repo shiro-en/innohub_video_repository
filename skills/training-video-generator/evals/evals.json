@@ -1,0 +1,23 @@
+{
+  "skill_name": "training-video-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "~/Downloads/remotion-training-video/input にある script.docx とスライド画像から研修動画を作成してください。Azure TTSを使います。",
+      "expected_output": "DOCXをscript.txtに変換し、スライド枚数とセクション数の一致を確認し、build-video.shを実行して動画を生成する",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "この台本テキストファイル（input/script.txt）とスライドフォルダ（input/slides/）から動画を作りたいです。プレビューモードで確認してから本番レンダリングしたいです。",
+      "expected_output": "まずプレビューモードで生成し、確認後にフルレンダリングを実行する",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "研修動画のナレーション音声だけ再生成したいです。声をnaokiに変えて、スピードを少し遅くしてください。",
+      "expected_output": "generate-audio.mjsを--voice naoki --rate 0.90オプションで実行し、その後generate-composition.mjsとrenderを実行する",
+      "files": []
+    }
+  ]
+}
